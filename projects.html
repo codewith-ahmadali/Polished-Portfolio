@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Project Detail">
         <link href="style.css" rel="stylesheet">
+        <script src="themeApply.js" defer></script>
         <script src="popupForm.js" defer></script>       
         <title>Projects Data & Info</title>
     </head>
@@ -16,9 +17,7 @@
                     <input class="search" id="search" type="search" name="search" placeholder="Search the projects...">
                     <button type="button">Search</button>
                 </form>
-                <div class="action btn">
-                <a href="Order.html">Hire Me</a>
-            </div>
+                <button class="action btn">Hire Me</button>
             </div>
         </header>
         <main>
@@ -27,28 +26,28 @@
             <article class="project-listbox">
                 <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Ahmad Ali's Portfolio</dd>                    
-                    <dt>Genre:</dt><dd>Single Page, Responsive web-design</dd>
-                    <dt>Project Link:</dt><dd>Portfolio website <a href="projects.html">Live Demo</a></dd>                    
+                    <dt>Genre:</dt><dd>Multi-Page website, Responsive web-design, Mobile First approch, Form validation, Portfolio</dd>
+                    <dt>Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/Polished-Portfolio/">Live Demo</a></dd>                    
                 </dl>
                 <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Universal Bakery Project</dd>
-                    <dt>Genre:</dt><dd>Multi Page, Responsive web-design, Business functional</dd>
-                    <dt>Project Link:</dt><dd>Universal Bakery <a href="projects.html">Live Demo</a></dd>
+                    <dt>Genre:</dt><dd>Multi-Page website, Responsive webdesign, Bakery</dd>
+                    <dt>Project Link:</dt><dd>Universal Bakery <a href="https://codewith-ahmadali.github.io/universal-bakery-app/">Live Demo</a></dd>
                 </dl>
-                <dl class="project-listitem">
+                <!-- <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Universal E-commerce Project</dd>
                     <dt>Genre:</dt><dd>Multi Page, Responsive web-design, Business functional, filter/search products, Database</dd>
                     <dt>Project Link:</dt><dd>Universal E-commerce <a href="projects.html">Live Demo</a></dd>
+                </dl> -->
+                <dl class="project-listitem">
+                    <dt>Project Name:</dt><dd>Dashboard Project</dd>
+                    <dt>Genre:</dt><dd>Single Page application, Responsive web-design, Dashboard , Property Complain Management</dd>
+                    <dt>Project Link:</dt><dd>In Progress <a href="https://codewith-ahmadali.github.io/Owner-issue-Mangement-Dashboard/">Live Demo</a></dd>
                 </dl>
                 <dl class="project-listitem">
-                    <dt>Project Name:</dt><dd>Example Project</dd>
-                    <dt>Genre:</dt><dd>Multi Page, Responsive web-design, Business functional</dd>
-                    <dt>Project Link:</dt><dd>Example<a href="projects.html">Live Demo</a></dd>
-                </dl>
-                <dl class="project-listitem">
-                    <dt>Project Name:</dt><dd>Example Project</dd>
-                    <dt>Genre:</dt><dd>Multi Page, Responsive web-design, Business functional</dd>
-                    <dt>Project Link:</dt><dd>Example <a href="projects.html">Live Demo</a></dd>
+                    <dt>Project Name:</dt><dd>Old style Portfolio</dd>                    
+                    <dt>Genre:</dt><dd>Multi-Page website, Responsive web-design, 90's style layout, Portfolio</dd>
+                    <dt>Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/developer-portfolio/index.html">Live Demo</a></dd>                    
                 </dl>
             </article>
         </section>
@@ -58,5 +57,59 @@
                 <p>&copy; 2026 Ahmad Ali</p>
             </div>
         </footer>
+    <dialog class="hire-form">
+        <form class="service-order-form" novalidate aria-describedby="form-inquiry">
+            <div class="form-head">
+                <span class="inquiry-message" id="form-inquiry"></span>
+                <button type="button" class="form-close btn">&times;</button>
+            </div>
+            <h1 id="order-form">Contact Form</h1>
+            <div class="user-name box">
+                <Label for="client-name">Name</Label>
+                <input type="text" id="client-name" name="fullName"
+                aria-describedby="name-error" autocomplete="name" required>
+                <span class="error-message" id="name-error" aria-live="polite"></span>
+            </div>
+            <div class="user-email box">
+                <label for="client-email">Email</label>
+                <input type="email" id="client-email" name="email"
+                autocomplete="email" inputmode="email" aria-describedby="email-error" required>
+                <span class="error-message" id="email-error" aria-live="polite"></span>
+            </div>
+            <div class="user-task box">
+                <label for="service-option">Select the task type</label>
+                <select name="service" id="service-option"
+                aria-describedby="task-error" required>
+                    <option value="" selected disabled>Task Type</option>
+                    <option value="single-page">Single-Page Website</option>
+                    <option value="multi-page">Multi-Page Website</option>
+                    <option value="bug-fixing">Frontend Bug Fixing (HTML/CSS/JS)</option>
+                    <option value="website-updates">Update Existing Website</option>
+                    <option value="other">Other Custom Request</option>
+                </select>
+                <span class="error-message" id="task-error" aria-live="polite"></span>
+            </div>
+            <div class="timePeriod box">
+                <label for="timePeriod">Completion With-In[Days]</label>
+                <input type="number" name="timePeriod" id="timePeriod"
+                value="1" max="120" min="1" inputmode="numeric" 
+                aria-describedby="time-error">
+                <span class="error-message" id="time-error" aria-live="polite"></span>
+            </div>
+            <div class="price-range box">
+                <label for="budget">Budget &nbsp;
+                    <output for="budget" class="budget-display">10</output>    
+                ($)</label>
+                <input type="range" name="budget" value="10"
+                id="budget" min="10" max="2000" step="10" 
+                aria-describedby="budget-error">
+                <span class="error-message" id="budget-error" aria-live="polite"></span>
+            </div>
+            <div class="send-button">
+                <button class="form-button" type="submit" name="submit">Send</button>
+                <button class="form-reset" type="button">Reset</button>
+            </div>
+        </form>
+    </dialog>
     </body>
 </html>

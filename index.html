@@ -6,7 +6,7 @@
         <meta name="description" content="Ahmad Ali's Portfolio">
         <link rel="stylesheet" href="style.css">
         <script src="dropdown.js" defer></script>
-        <script src="script.js" defer></script>
+        <script src="themeApply.js" defer></script>
         <script src="popupForm.js" defer></script>
         <title>Ahmad Ali's | Portfolio</title>
     </head>
@@ -113,14 +113,14 @@
             <h2 id="project-heading">PROJECTS</h2>
             <article class="project-listbox">
                 <dl class="project-listitem">
-                    <dt>Project Name:</dt><dd>Ahmad Ali's Portfolio</dd>                    
-                    <dt>Genre:</dt><dd>Single Page, Responsive webdesign</dd>
-                    <dt>Project Link:</dt><dd>Portfolio website <a href="projects.html">Live Demo</a></dd>                    
+                    <dt>Project Name:</dt><dd>Old style Portfolio</dd>                    
+                    <dt>Genre:</dt><dd>Multi-Page website, Responsive web-design, 90's style layout, Portfolio</dd>
+                    <dt>Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/developer-portfolio/index.html">Live Demo</a></dd>                    
                 </dl>
                 <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Universal Bakery Project</dd>
-                    <dt>Genre:</dt><dd>Multi Page, Responsive webdesign, Business functional</dd>
-                    <dt>Project Link:</dt><dd>Universal Bakery <a href="projects.html">Live Demo</a></dd>
+                    <dt>Genre:</dt><dd>Multi-Page website, Responsive webdesign, Bakery</dd>
+                    <dt>Project Link:</dt><dd>Universal Bakery <a href="https://codewith-ahmadali.github.io/universal-bakery-app/">Live Demo</a></dd>
                 </dl>
             </article>
         </section>
@@ -136,48 +136,56 @@
             </div>
     </footer>
     <dialog class="hire-form">
-        <form class="service-order-form" aria-labelledby="Order-form">
+        <form class="service-order-form" novalidate aria-describedby="form-inquiry">
             <div class="form-head">
+                <span class="inquiry-message" id="form-inquiry"></span>
                 <button type="button" class="form-close btn">&times;</button>
             </div>
             <h1 id="order-form">Contact Form</h1>
             <div class="user-name box">
-                <Label for="client-name">Name:</Label>
-                <input type="text" id="client-name" name="client-name" Pattern="[a-zA-Z\s]+" required>
+                <Label for="client-name">Name</Label>
+                <input type="text" id="client-name" name="fullName"
+                aria-describedby="name-error" autocomplete="name" required>
+                <span class="error-message" id="name-error" aria-live="polite"></span>
             </div>
             <div class="user-email box">
-                <label for="client-email">Email:</label>
-                <input type="email" id="client-email" name="client-email" required>
+                <label for="client-email">Email</label>
+                <input type="email" id="client-email" name="email"
+                autocomplete="email" inputmode="email" aria-describedby="email-error" required>
+                <span class="error-message" id="email-error" aria-live="polite"></span>
             </div>
             <div class="user-task box">
-                <fieldset>
-                    <legend>Required service</legend>
-                    <select name="service-option" id="service-option">
-                        <option value="single-page">Single-Page Website</option>
-                        <option value="multi-page">Multi-Page Website</option>
-                        <option value="bug-fixing">Frontend Bug Fixing (HTML/CSS/JS)</option>
-                        <option value="website-updates">Update Existing Website</option>
-                        <option value="other">Other Custom Request</option>
-                    </select>
-                </fieldset>
+                <label for="service-option">Select the task type</label>
+                <select name="service" id="service-option"
+                aria-describedby="task-error" required>
+                    <option value="" selected disabled>Task Type</option>
+                    <option value="single-page">Single-Page Website</option>
+                    <option value="multi-page">Multi-Page Website</option>
+                    <option value="bug-fixing">Frontend Bug Fixing (HTML/CSS/JS)</option>
+                    <option value="website-updates">Update Existing Website</option>
+                    <option value="other">Other Custom Request</option>
+                </select>
+                <span class="error-message" id="task-error" aria-live="polite"></span>
+            </div>
+            <div class="timePeriod box">
+                <label for="timePeriod">Completion With-In[Days]</label>
+                <input type="number" name="timePeriod" id="timePeriod"
+                value="1" max="120" min="1" inputmode="numeric" 
+                aria-describedby="time-error">
+                <span class="error-message" id="time-error" aria-live="polite"></span>
             </div>
             <div class="price-range box">
-                <fieldset class="budget-fieldset">
-                    <legend>Budget</legend>
-                    <div>
-                        <label for="minlimit">Min:($)</label>
-                        <input type="number" name="minPriceRange" value="10"
-                         id="minlimit" min="10" max="10000" step="10">
-                    </div>
-                    <div>
-                        <label for="maxlimit">Max:($)</label>
-                        <input type="number" name="maxPriceRange" value="100"
-                         id="maxlimit" min="10" max="10000" step="10">
-                    </div>
-                </fieldset>
+                <label for="budget">Budget &nbsp;
+                    <output for="budget" class="budget-display">10</output>    
+                ($)</label>
+                <input type="range" name="budget" value="10"
+                id="budget" min="10" max="2000" step="10" 
+                aria-describedby="budget-error">
+                <span class="error-message" id="budget-error" aria-live="polite"></span>
             </div>
             <div class="send-button">
                 <button class="form-button" type="submit" name="submit">Send</button>
+                <button class="form-reset" type="button">Reset</button>
             </div>
         </form>
     </dialog>

@@ -14,6 +14,7 @@ function applyTheme(obj){
     if(obj.accent)root.style.setProperty('--accent-color',obj.accent);
     if(obj.primary) root.style.setProperty('--primary-color',obj.primary);
     if(obj.mainText) root.style.setProperty('--main-text' , obj.mainText);
+    if(obj.secondary) root.style.setProperty('--secondary-color',obj.secondary);
 }
 
 function saveTheme(partial){
@@ -23,7 +24,7 @@ function saveTheme(partial){
     applyTheme(updated);
 }
 
-
+if(btnBlock){
 fetch(URL)
 .then((response)=>{
     if(!response.ok){
@@ -46,6 +47,7 @@ fetch(URL)
         btnBlock.appendChild(btn);
     }
 })
+}
 
 if (savedTheme) {
   applyTheme(JSON.parse(savedTheme));
@@ -57,7 +59,8 @@ input.addEventListener('input', (e)=>{
     saveTheme({[prop] : e.target.value});
 })});
 
-resetBtn.addEventListener("click", () => {
+
+resetBtn?.addEventListener("click", () => {
     localStorage.removeItem(storageKey);
     root.removeAttribute("style");
     accentInput.value = "#27272A";

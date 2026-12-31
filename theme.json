@@ -4,6 +4,7 @@
     "bgPage": "#f8fafc",
     "bgSurface": "#ffffff",
     "primary": "#52525B",
+    "secondary": "#9a9aa6",
     "accent": "#27272A",
     "mainText": "#2a2a56"
   },
@@ -12,6 +13,7 @@
     "bgPage": "#f0f4ff",
     "bgSurface": "#ffffff",
     "primary": "#3730a3",
+    "secondary": "#818cf8",
     "accent": "#1d4ed8",
     "mainText": "#1e1b4b"
   },
@@ -20,6 +22,7 @@
     "bgPage": "#f0fdf4",
     "bgSurface": "#ffffff",
     "primary": "#166534",
+    "secondary": "#6ee7b7",
     "accent": "#15803d",
     "mainText": "#14532d"
   },
@@ -28,6 +31,7 @@
     "bgPage": "#0f172a",
     "bgSurface": "#1e293b",
     "primary": "#334155",
+    "secondary": "#94a3b8",
     "accent": "#38bdf8",
     "mainText": "#0148ad"
   }
