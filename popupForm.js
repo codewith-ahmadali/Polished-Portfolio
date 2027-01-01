@@ -33,9 +33,9 @@ const validationRules = {
         if(!/^[a-zA-Z\s]+$/.test(value)) return 'Only Alphabatic Character.';
         return '';
     },
-    email : (value)=>{
-        if(!value) return 'Email is required.';
-        if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value)) return 'Incorrect Email.';
+    pageCount : (value)=>{
+        if(!value) return 'Number is required.';
+        if(1 > value || value > 10) return 'Page must be b/w 1 to 10.';
         return '';
     },
     service :(value)=>{
