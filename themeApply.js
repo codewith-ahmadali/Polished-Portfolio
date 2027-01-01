@@ -1,5 +1,5 @@
 const btnBlock = document.querySelector('.theme-btnGroup');
-const URL = 'theme.json';
+const themeURL = 'theme.json';
 const root = document.documentElement;
 const storageKey = 'Theme-Storage';
 const accentInput= document.getElementById('accent-color');
@@ -25,7 +25,7 @@ function saveTheme(partial){
 }
 
 if(btnBlock){
-fetch(URL)
+fetch(themeURL)
 .then((response)=>{
     if(!response.ok){
         throw new Error(`Error : ${response.status}`);

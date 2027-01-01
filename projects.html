@@ -6,7 +6,8 @@
         <meta name="description" content="Project Detail">
         <link href="style.css" rel="stylesheet">
         <script src="themeApply.js" defer></script>
-        <script src="popupForm.js" defer></script>       
+        <script src="popupForm.js" defer></script>
+        <script src="projectFilter.js" defer></script>      
         <title>Projects Data & Info</title>
     </head>
     <body>
@@ -15,7 +16,7 @@
                 <a href="index.html" class="logo">Ahmad Ali</a>
                 <form class="search-box" role="search" aria-label="Search the projects">
                     <input class="search" id="search" type="search" name="search" placeholder="Search the projects...">
-                    <button type="button">Search</button>
+                    <button type="submit" class="search-btn">Search</button>
                 </form>
                 <button class="action btn">Hire Me</button>
             </div>
@@ -27,27 +28,27 @@
                 <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Ahmad Ali's Portfolio</dd>                    
                     <dt>Genre:</dt><dd>Multi-Page website, Responsive web-design, Mobile First approch, Form validation, Portfolio</dd>
-                    <dt>Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/Polished-Portfolio/">Live Demo</a></dd>                    
+                    <dt class="linkName">Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/Polished-Portfolio/">Live Demo</a></dd>                    
                 </dl>
                 <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Universal Bakery Project</dd>
                     <dt>Genre:</dt><dd>Multi-Page website, Responsive webdesign, Bakery</dd>
-                    <dt>Project Link:</dt><dd>Universal Bakery <a href="https://codewith-ahmadali.github.io/universal-bakery-app/">Live Demo</a></dd>
+                    <dt class="linkName">Project Link:</dt><dd>Universal Bakery <a href="https://codewith-ahmadali.github.io/universal-bakery-app/">Live Demo</a></dd>
                 </dl>
                 <!-- <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Universal E-commerce Project</dd>
                     <dt>Genre:</dt><dd>Multi Page, Responsive web-design, Business functional, filter/search products, Database</dd>
-                    <dt>Project Link:</dt><dd>Universal E-commerce <a href="projects.html">Live Demo</a></dd>
+                    <dt class="linkName">Project Link:</dt><dd>Universal E-commerce <a href="projects.html">Live Demo</a></dd>
                 </dl> -->
                 <dl class="project-listitem">
                     <dt>Project Name:</dt><dd>Dashboard Project</dd>
                     <dt>Genre:</dt><dd>Single Page application, Responsive web-design, Dashboard , Property Complain Management</dd>
-                    <dt>Project Link:</dt><dd>In Progress <a href="https://codewith-ahmadali.github.io/Owner-issue-Mangement-Dashboard/">Live Demo</a></dd>
+                    <dt class="linkName">Project Link:</dt><dd>In Progress <a href="https://codewith-ahmadali.github.io/Owner-issue-Mangement-Dashboard/">Live Demo</a></dd>
                 </dl>
                 <dl class="project-listitem">
-                    <dt>Project Name:</dt><dd>Old style Portfolio</dd>                    
+                    <dt>Project Name:</dt><dd>Old Style Portfolio</dd>                    
                     <dt>Genre:</dt><dd>Multi-Page website, Responsive web-design, 90's style layout, Portfolio</dd>
-                    <dt>Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/developer-portfolio/index.html">Live Demo</a></dd>                    
+                    <dt class="linkName">Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/developer-portfolio/index.html">Live Demo</a></dd>                    
                 </dl>
             </article>
         </section>
@@ -61,7 +62,10 @@
         <form class="service-order-form" novalidate aria-describedby="form-inquiry">
             <div class="form-head">
                 <span class="inquiry-message" id="form-inquiry"></span>
-                <button type="button" class="form-close btn">&times;</button>
+                <button type="button" class="form-close btn" aria-label="Close form">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="icons.svg#close"></use>
+                    </svg></button>
             </div>
             <h1 id="order-form">Contact Form</h1>
             <div class="user-name box">

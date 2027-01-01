@@ -65,7 +65,7 @@
                     </div>
                 </div>
                 <div class="btn-group">
-                    <a class="work-view btn">View My Work</a>
+                    <a class="work-view btn" href="projects.html">View My Work</a>
                     <button type="button" class="action btn">Hire Me</button>
                 </div>
             </section>
@@ -113,7 +113,7 @@
             <h2 id="project-heading">PROJECTS</h2>
             <article class="project-listbox">
                 <dl class="project-listitem">
-                    <dt>Project Name:</dt><dd>Old style Portfolio</dd>                    
+                    <dt>Project Name:</dt><dd>Old Style Portfolio</dd>                    
                     <dt>Genre:</dt><dd>Multi-Page website, Responsive web-design, 90's style layout, Portfolio</dd>
                     <dt>Project Link:</dt><dd>Portfolio website <a href="https://codewith-ahmadali.github.io/developer-portfolio/index.html">Live Demo</a></dd>                    
                 </dl>
@@ -139,7 +139,10 @@
         <form class="service-order-form" novalidate aria-describedby="form-inquiry">
             <div class="form-head">
                 <span class="inquiry-message" id="form-inquiry"></span>
-                <button type="button" class="form-close btn">&times;</button>
+                <button type="button" class="form-close btn" aria-label="Close form">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="icons.svg#close"></use>
+                    </svg></button>
             </div>
             <h1 id="order-form">Contact Form</h1>
             <div class="user-name box">
