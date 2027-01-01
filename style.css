@@ -390,6 +390,10 @@ button{
 }
 
 .theme-btnGroup button{
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
     padding: var(--padding-smallestbutton);
     border-radius: var(--radius-small);
     line-height: 0.8rem;
@@ -398,7 +402,6 @@ button{
     background-color: var(--bg-page);
     box-shadow: 0 2px 4px color-mix(in srgb, var(--border-subtle) 60%, #ffffff);
     border: none;
-    border: nonej;
     transition: transform 0.25s ease, background-color 0.25s ease;
 }
 
